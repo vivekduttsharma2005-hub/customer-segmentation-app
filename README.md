@@ -81,8 +81,7 @@ streamlit run app.py
 
 ## 🌍 Live Demo
 
-👉 (Add your Streamlit app link here after deployment)
-
+👉https://customer-segmentation-app-aqpkmccq82t9xz8khqmghk.streamlit.app/
 ---
 
 ## 📈 Business Impact
